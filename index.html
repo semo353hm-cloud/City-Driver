@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Car Driver: Mission</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <div id="topbar">
+      <div id="title">Car Driver: Mission</div>
+      <div id="stats">Loading...</div>
+    </div>
+    <div id="hint">WASD/Arrows move • Space brake • P pause • M missions • G garage</div>
+    <div id="flash"></div>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div id="centerMenu" class="panel hidden">
+    <h2>Paused</h2>
+    <div class="row">
+      <button id="btnResume">Resume</button>
+      <button id="btnSave">Save</button>
+      <button id="btnLoad">Load</button>
+    </div>
+    <div class="row">
+      <button id="btnMission">Missions</button>
+      <button id="btnGarage">Garage</button>
+      <button id="btnReset">Reset</button>
+    </div>
+  </div>
+
+  <div id="missions" class="panel hidden">
+    <h2>Missions</h2>
+    <div id="missionList"></div>
+    <div class="row">
+      <button id="btnMissionClose">Close</button>
+    </div>
+  </div>
+
+  <div id="garage" class="panel hidden">
+    <h2>Garage</h2>
+    <div id="garageStats"></div>
+    <div class="row">
+      <button id="upEngine">Engine</button>
+      <button id="upBrake">Brakes</button>
+      <button id="upArmor">Armor</button>
+      <button id="upFuel">Fuel</button>
+    </div>
+    <div class="row">
+      <button id="btnGarageClose">Close</button>
+    </div>
+  </div>
+
+  <div id="touchControls">
+    <div class="pad left">
+      <button data-k="left">◀</button>
+      <button data-k="down">▼</button>
+      <button data-k="up">▲</button>
+      <button data-k="right">▶</button>
+    </div>
+    <div class="pad right">
+      <button id="btnPause">P</button>
+      <button id="btnMission2">M</button>
+      <button id="btnGarage2">G</button>
+      <button data-k="brake">■</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
